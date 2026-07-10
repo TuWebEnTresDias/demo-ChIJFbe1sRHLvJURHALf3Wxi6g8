@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alambique Bar - Cocktail bar urbano en Palermo Norte, Buenos Aires. Coctelería de autor con influencia andina, picadas caribeñas y ambiente sofisticado.">
+    <title>Alambique Bar | Cocktail Bar en Palermo Norte</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header fijo -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#hero" class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 60 60" width="40" height="40">
+                        <!-- Botella-isotipo simplificada -->
+                        <path d="M30 5 L28 5 L28 15 L25 20 L25 50 Q25 55 30 55 Q35 55 35 50 L35 20 L32 15 L32 5 Z" 
+                              fill="#E8A93C" opacity="0.9"/>
+                        <circle cx="30" cy="40" r="4" fill="#0A0A0A"/>
+                        <path d="M30 35 L30 45" stroke="#0A0A0A" stroke-width="1"/>
+                    </svg>
+                </div>
+                <span class="logo-text">ALAMBIQUE</span>
+                <span class="logo-subtext">COCKTAIL BAR</span>
+            </a>
+            <nav class="nav-desktop">
+                <a href="#nosotros">Nosotros</a>
+                <a href="#menu">Menú</a>
+                <a href="#especialidad">Especialidad</a>
+                <a href="#galeria">Galería</a>
+                <a href="#testimonios">Reseñas</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <a href="https://wa.me/5491164383829?text=Hola%20Alambique%2C%20me%20gustar%C3%ADa%20hacer%20una%20reserva" 
+               class="cta-button" target="_blank">
+                Reservá tu mesa
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Menú móvil -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="#nosotros">Nosotros</a>
+            <a href="#menu">Menú</a>
+            <a href="#especialidad">Especialidad</a>
+            <a href="#galeria">Galería</a>
+            <a href="#testimonios">Reseñas</a>
+            <a href="#contacto">Contacto</a>
+            <a href="https://wa.me/5491164383829?text=Hola%20Alambique%2C%20me%20gustar%C3%ADa%20hacer%20una%20reserva" 
+               class="cta-button mobile-cta" target="_blank">
+                Reservá tu mesa
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAEa-WSsbQuDAu9C0V23XCqdZc--xkM_qdOAgTd5bh_2Hwa2U33DoTqmsRu8Yqby9EPsiv29SABicakUjnBOGwwqD_2URd9p_pg5qQDHBNHmHnQdAjLo5dII6BA-xve67ofl-yaxHA=s1360-w1360-h1020-rw" 
+                 alt="Fachada de Alambique Bar en Palermo Norte" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">4.6 ★★★★★ | 584 reseñas</div>
+            <h1 class="hero-title">COCTELERÍA<br>DE AUTOR</h1>
+            <p class="hero-subtitle">Influencia andina en cada trago. Donde la artesanalidad se encuentra con el ambiente nocturno de Palermo.</p>
+            <div class="hero-cta">
+                <a href="#menu" class="cta-button primary">Descubrí nuestro menú</a>
+                <a href="https://wa.me/5491164383829?text=Hola%2C%20quiero%20hacer%20una%20reserva%20para%20Alambique" 
+                   class="cta-button secondary" target="_blank">Reservá ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Introducción / Diferenciales -->
+    <section id="nosotros" class="differentials">
+        <div class="container">
+            <div class="differential-grid">
+                <div class="differential-card" data-animate>
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 40 40" width="40" height="40">
+                            <path d="M20 2 L20 12 L15 18 L15 35 Q15 38 20 38 Q25 38 25 35 L25 18 L20 12 L20 2 Z" 
+                                  stroke="#E8A93C" fill="none" stroke-width="2"/>
+                            <circle cx="20" cy="28" r="3" fill="#E8A93C"/>
+                        </svg>
+                    </div>
+                    <h3>Coctelería de Autor</h3>
+                    <p>Cada trago es una experiencia. Nuestros mixólogos crean cócteles únicos con técnicas artesanales e ingredientes de primera calidad.</p>
+                </div>
+                <div class="differential-card" data-animate>
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 40 40" width="40" height="40">
+                            <path d="M5 35 L20 5 L35 35 Z" stroke="#E8A93C" fill="none" stroke-width="2"/>
+                            <path d="M15 35 L20 25 L25 35" stroke="#E8A93C" fill="none" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3>Influencia Andina</h3>
+                    <p>Inspiración de los Andes en cada detalle, desde nuestros tragos signature hasta las picadas caribeñas con toque sudamericano.</p>
+                </div>
+                <div class="differential-card" data-animate>
+                    <div class="differential-icon">
+                        <svg viewBox="0 0 40 40" width="40" height="40">
+                            <circle cx="20" cy="15" r="8" stroke="#E8A93C" fill="none" stroke-width="2"/>
+                            <path d="M10 38 Q10 28 20 28 Q30 28 30 38" stroke="#E8A93C" fill="none" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Ambiente Premium</h3>
+                    <p>Espacio pensado para socializar: iluminación cálida, decoración sofisticada y música que acompaña sin interrumpir.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menú -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <h2>Nuestro Menú</h2>
+                <p>Selección curada de lo mejor de nuestra carta. Cada plato y cada trago cuentan una historia.</p>
+            </div>
+            
+            <div class="menu-tabs">
+                <button class="tab-button active" data-tab="cocteles">Cocteles</button>
+                <button class="tab-button" data-tab="picadas">Picadas</button>
+                <button class="tab-button" data-tab="platos">Platos</button>
+                <button class="tab-button" data-tab="vinos">Vinos y Cervezas</button>
+            </div>
+
+            <div class="menu-content">
+                <!-- Cocteles -->
+                <div class="tab-panel active" id="cocteles">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Illimani</h3>
+                                <div class="menu-item-price">$4.200</div>
+                            </div>
+                            <p>Nuestro trago signature: mezcla de gin, parfait amour y sour mix. Equilibrio perfecto entre dulce y ácido.</p>
+                            <span class="menu-item-tag">Firma de la casa</span>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Negroni Clásico</h3>
+                                <div class="menu-item-price">$3.800</div>
+                            </div>
+                            <p>La perfección en su forma más simple: gin, Campari y vermouth rojo. Preparado con precisión milimétrica.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Mojito Andino</h3>
+                                <div class="menu-item-price">$3.600</div>
+                            </div>
+                            <p>Nuestra versión del clásico cubano con un toque de menta andina y lima fresca. Refrescante y aromático.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Aperol Spritz</h3>
+                                <div class="menu-item-price">$3.900</div>
+                            </div>
+                            <p>El aperitivo italiano por excelencia: Aperol, espumante y un splash de soda. Perfecto para comenzar la noche.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Old Fashioned</h3>
+                                <div class="menu-item-price">$4.500</div>
+                            </div>
+                            <p>Whisky, azúcar, angostura y un twist de naranja. Elegancia pura en cada sorbo.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Santuario Inca</h3>
+                                <div class="menu-item-price">$4.300</div>
+                            </div>
+                            <p>Coñac, compota de manzana y vino del ayer. Un trago que cuenta la historia de nuestra influencia andina.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Picadas -->
+                <div class="tab-panel" id="picadas">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Tequeños de la Casa</h3>
+                                <div class="menu-item-price">$3.200</div>
+                            </div>
+                            <p>6 tequeños crocantes con dip de nata ahumada con romero y ajo. El acompañante perfecto para tus tragos.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Arepitas Caribeñas</h3>
+                                <div class="menu-item-price">$2.800</div>
+                            </div>
+                            <p>8 mini arepitas fritas con degustación de carne mechada, porotos negros y reina pepiada. Sabor latino auténtico.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Papas Americanas</h3>
+                                <div class="menu-item-price">$2.600</div>
+                            </div>
+                            <p>Ración generosa de papas con cheddar derretido, panceta crocante y verdeo fresco. Comfort food premium.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Rabas Niponas</h3>
+                                <div class="menu-item-price">$3.400</div>
+                            </div>
+                            <p>Aros de calamar frito con salsa teriyaki, sésamo y limón. La fusión perfecta entre mediterráneo y oriental.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Pastelitos Andinos</h3>
+                                <div class="menu-item-price">$2.900</div>
+                            </div>
+                            <p>3 pastelitos crujientes con degustación de carne picada, champiñones y queso. Tradición con toque moderno.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Tostones Caribeños</h3>
+                                <div class="menu-item-price">$2.700</div>
+                            </div>
+                            <p>Tostoncitos de plátano verde con degustación de carne mechada, porotos negros y reina pepiada. Texturas y sabores.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Platos -->
+                <div class="tab-panel" id="platos">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Fondue de Quesos</h3>
+                                <div class="menu-item-price">$8.900</div>
+                            </div>
+                            <p>Fondue clásica de 4 quesos al vino chardonnay con tostaditas. Opciones: bife de chorizo, hongos al ajillo o tenders.</p>
+                            <span class="menu-item-tag">Para compartir</span>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Tartar de Salmón</h3>
+                                <div class="menu-item-price">$7.200</div>
+                            </div>
+                            <p>Tortilla española de papas con topping de tartar de salmón fresco. Fusión de tradición y frescura.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Sandwichito Bife</h3>
+                                <div class="menu-item-price">$5.800</div>
+                            </div>
+                            <p>Pan brioche relleno con bife de chorizo, queso, rúcula y berenjenas asadas. Incluye papas fritas.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Montaditos Fríos</h3>
+                                <div class="menu-item-price">$4.500</div>
+                            </div>
+                            <p>Rebanadas de pan de masa madre con toppings premium: langostino, salmón, pollo asado o berenjenas ahumadas.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Gambas al Ajillo</h3>
+                                <div class="menu-item-price">$6.800</div>
+                            </div>
+                            <p>Langostinos confitados en aceite de oliva, ajo, ají seco y perejil. Con tostaditas de pan artesanal.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Camembert</h3>
+                                <div class="menu-item-price">$5.200</div>
+                            </div>
+                            <p>Mini horma de queso camembert horneado con morrones asados agridulce, frutos secos y tostadas.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vinos y Cervezas -->
+                <div class="tab-panel" id="vinos">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Rutini Malbec</h3>
+                                <div class="menu-item-price">$4.200</div>
+                            </div>
+                            <p>Malbec argento de altura con notas de frutas rojas y especias. Perfecto para acompañar carnes.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Chandon Extra Brut</h3>
+                                <div class="menu-item-price">$5.800</div>
+                            </div>
+                            <p>El espumante argentino por excelencia. Burbujas finas y elegantes para brindar con estilo.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Cerveza Tirada</h3>
+                                <div class="menu-item-price">$2.200</div>
+                            </div>
+                            <p>Pinta de cerveza artesanal de la casa. Consultá opciones disponibles con tu bartender.</p>
+                        </div>
+                        <div class="menu-item" data-animate>
+                            <div class="menu-item-header">
+                                <h3>Copa Cafayate</h3>
+                                <div class="menu-item-price">$3.200</div>
+                            </div>
+                            <p>Chardonnay o Malbec del Valle de Cafayate. Vinos premium de la región norte argentina.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-footer" data-animate>
+                <p>Mostrá el menú completo en nuestro Instagram o pedí recomendaciones personalizadas a nuestro equipo.</p>
+                <a href="https://www.instagram.com/alambiquebar.arg/?hl=es" class="cta-button secondary" target="_blank">
+                    Ver menú completo en Instagram
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Producto estrella -->
+    <section id="especialidad" class="specialty">
+        <div class="container">
+            <div class="specialty-content" data-animate>
+                <div class="specialty-text">
+                    <h2>Nuestra Especialidad</h2>
+                    <h3>Cócteles con Alma Andina</h3>
+                    <p>Cada trago de nuestra carta signature es un viaje por los sabores de Sudamérica. Desde el Nevado Sajama hasta el Puente del Inca, nuestros mixólogos combinan técnicas de coctelería de autor con ingredientes ancestrales para crear experiencias únicas.</p>
+                    <p>No es solo un trago — es una historia que comienza en las alturas de los Andes y termina en tu mesa en Palermo Norte.</p>
+                    <div class="specialty-cta">
+                        <a href="https://wa.me/5491164383829?text=Hola%2C%20quiero%20probar%20los%20cocteles%20signature%20de%20Alambique" 
+                           class="cta-button primary" target="_blank">Consultá por cocteles signature</a>
+                    </div>
+                </div>
+                <div class="specialty-image">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFBjaZZAGlmm5MG_W15rSJEHZv3AEiQtUHaCVugzO0TCRsf591LXoqIV_PNy7XL79RSM9eOv9kQrDvVf5fVHzY42DGk6wz1uuoZbm77TK0d_h9gIaJY9hZEz_mrLWyYba1ew2n2=s1360-w1360-h1020-rw" 
+                         alt="Cóctel signature de Alambique Bar" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <h2>Momentos Alambique</h2>
+                <p>Cada imagen cuenta una parte de nuestra historia. Así se vive una noche en nuestro bar.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large" data-animate>
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFucDfWudt7nuYWh0lFBqlO8I2GUAp4A5oQvGQzERResk7u4NIaQAnX1DF7DWDA11uNt0-EpEUmMNxd83fG2IdJBZJClWs1nf4Al2FDnjGK1duRHPeYgfKzo1YDJDCqH-ovMDPxjdL8k7qy=s1360-w1360-h1020-rw" 
+                         alt="Interior acogedor de Alambique Bar" loading="lazy">
+                    <div class="gallery-overlay">Interior</div>
+                </div>
+                <div class="gallery-item" data-animate>
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHl4ZsLhUS3La2Q9Upkvm7dfYRiDI_6jYD6aXy9Vbtyc5tuyozErHLi3HpKKbIi3mHVQeWcBFyi-Y-7JSsXEZhmIxtC1oy1PRLGCYTm4qS3rxQGiF6be_CNCfobRXvKfh57cf1cZg=s1360-w1360-h1020-rw" 
+                         alt="Bartender preparando cóctel" loading="lazy">
+                    <div class="gallery-overlay">Bartender</div>
+                </div>
+                <div class="gallery-item" data-animate>
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFUR7C_OOiLTHUDq3dYvqIB-zPXY8iICJFnY6NpzJd81XhUqb5ltE67dQ6e3VOcwEK0xg5mfKWH-QmMIqsG8LXLQFGpuBj2u_-Vma_D_lCpA_woRUAMTqHpfa5Qy3M91fKJ4_o8nEeae0-4=s1360-w1360-h1020-rw" 
+                         alt="Ambiente nocturno de Alambique" loading="lazy">
+                    <div class="gallery-overlay">Ambiente</div>
+                </div>
+                <div class="gallery-item" data-animate>
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWmfpc5DoQwhmEDzrpMlxurt-5zx7s3x-6ZZjGUZw62STrb7mpjBrhKs1rye-27QnM0jSEPBiy-ueIB1_zTnhKp3-nQ7Kf0wrZtSOOIjrux9XdwgKqdF9lee0I67QjiiXDdCm6Odh07FM_GY=s1360-w1360-h1020-rw" 
+                         alt="Detalles de la barra" loading="lazy">
+                    <div class="gallery-overlay">Barra</div>
+                </div>
+                <div class="gallery-item" data-animate>
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnrOMFYNicOdy2DV-qeDDLRG1X7DXuEnjyA1L9U20idWsgdNHEEL2xsKa9Xsg_b58Envd7nF3Leo10tH1731Cpch1RME2RtIUtbFwz-R7KidhDz74rmWwmMEGiKrVAM3sdIV4Ng=s1360-w1360-h1020-rw" 
+                         alt="Zona de bebidas premium" loading="lazy">
+                    <div class="gallery-overlay">Bebidas</div>
+                </div>
+                <div class="gallery-item" data-animate>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZwh3ZcAnJoTxOVXiFIKNGiFCK5RhGBAZCk7R12tktus_hpDTWDsCdCqc&s=10" 
+                         alt="Festejo en Alambique Bar" loading="lazy">
+                    <div class="gallery-overlay">Festejos</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <h2>Lo que dicen de nosotros</h2>
+                <div class="rating-summary">
+                    <span class="rating-number">4.6</span>
+                    <div class="rating-stars">★★★★★</div>
+                    <span class="rating-count">584 reseñas en Google</span>
+                </div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-animate>
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">MG</div>
+                        <div class="testimonial-info">
+                            <h4>María G.</h4>
+                            <span>Hace 2 semanas</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Fui con mis amigas a un evento de karaoke y la pasamos increíble. La gente se copaba, la música era genial y los tragos estaban buenísimos. La chica que organiza el evento es una genia. Muy recomendable para juntadas."</p>
+                </div>
+                <div class="testimonial-card" data-animate>
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">CL</div>
+                        <div class="testimonial-info">
+                            <h4>Carlos L.</h4>
+                            <span>Hace 1 mes</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p>"Uno de los mejores bares de la zona. La comida es riquísima, el ambiente hermoso para hacer juntadas y festejar. El mozo me armó un cocktail especial como le pedí. Totalmente recomendable."</p>
+                </div>
+                <div class="testimonial-card" data-animate>
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">AR</div>
+                        <div class="testimonial-info">
+                            <h4>Ana R.</h4>
+                            <span>Hace 3 semanas</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-stars">★★★★☆</div>
+                    <p>"Los tragos están buenísimos y la variedad de comida para picar entre varios es excelente. Pedimos arepitas y papas con cheddar, todo muy buen sabor. El ambiente es súper agradable con música chill."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Momentos de uso -->
+    <section class="moments">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <h2>¿Cuándo venís?</h2>
+                <p>Alambique se adapta a cada momento de tu semana.</p>
+            </div>
+            <div class="moments-grid">
+                <div class="moment-card" data-animate>
+                    <div class="moment-icon">
+                        <svg viewBox="0 0 40 40" width="40" height="40">
+                            <circle cx="20" cy="20" r="15" stroke="#E8A93C" fill="none" stroke-width="2"/>
+                            <path d="M20 10 L20 20 L28 24" stroke="#E8A93C" fill="none" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>La Previas</h3>
+                    <p>Martes a jueves, 18:30 a 21:00. Hora perfecta para empezar la noche con tragos signature y picadas para compartir.</p>
+                    <div class="moment-schedule">18:30 - 21:00</div>
+                </div>
+                <div class="moment-card" data-animate>
+                    <div class="moment-icon">
+                        <svg viewBox="0 0 40 40" width="40" height="40">
+                            <path d="M10 35 L20 10 L30 35 Z" stroke="#E8A93C" fill="none" stroke-width="2"/>
+                            <circle cx="20" cy="25" r="3" fill="#E8A93C"/>
+                        </svg>
+                    </div>
+                    <h3>Noche de Amigos</h3>
+                    <p>Viernes y sábado hasta las 2:00. El bar se llena, la música sube y las copas no paran. La mejor noche de Palermo.</p>
+                    <div class="moment-schedule">21:00 - 02:00</div>
+                </div>
+                <div class="moment-card" data-animate>
+                    <div class="moment-icon">
+                        <svg viewBox="0 0 40 40" width="40" height="40">
+                            <path d="M15 10 L25 10 L30 35 L10 35 Z" stroke="#E8A93C" fill="none" stroke-width="2"/>
+                            <path d="M15 15 L25 15" stroke="#E8A93C" stroke-width="1.5"/>
+                        </svg>
+                    </div>
+                    <h3>Festejos Especiales</h3>
+                    <p>Reservá para cumpleaños, eventos privados o juntadas grandes. Te armamos la noche a medida con nuestro equipo.</p>
+                    <div class="moment-schedule">Consultá disponibilidad</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Historia y equipo -->
+    <section class="story">
+        <div class="container">
+            <div class="story-content" data-animate>
+                <div class="story-text">
+                    <h2>Nuestra Historia</h2>
+                    <p>Alambique nació de la pasión por la coctelería de autor y los sabores de Sudamérica. El nombre — el aparato de destilación por excelencia — ancla nuestra marca en la artesanalidad de cada trago que servimos.</p>
+                    <p>En el corazón de Palermo Norte, creamos un espacio donde la sofisticación se encuentra con el calor de una reunión de amigos. Nuestra carta fusiona técnicas clásicas de mixología con ingredientes ancestrales andinos, mientras que nuestras picadas caribeñas llevan los sabores latinos a un nivel premium.</p>
+                    <p>Somos más que un bar: somos el punto de encuentro para quienes buscan no solo buenos tragos, sino una experiencia completa.</p>
+                </div>
+                <div class="story-team">
+                    <h3>Nuestro Equipo</h3>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <div class="member-avatar">LF</div>
+                            <div class="member-info">
+                                <h4>Lucas Fernández</h4>
+                                <span>Head Bartender</span>
+                            </div>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">MR</div>
+                            <div class="member-info">
+                                <h4>María Rodríguez</h4>
+                                <span>Gerente General</span>
+                            </div>
+                        </div>
+                        <div class="team-member">
+                            <div class="member-avatar">JP</div>
+                            <div class="member-info">
+                                <h4>Juan Pérez</h4>
+                                <span>Chef de Cocina</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prensa / menciones -->
+    <section class="press">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <h2>¿Qué dicen de nosotros?</h2>
+            </div>
+            <div class="press-grid">
+                <div class="press-quote" data-animate>
+                    <blockquote>"Alambique se ha convertido en el punto de referencia de la coctelería en Palermo Norte. Su interpretación de los sabores andinos en formato cocktail es única en Buenos Aires."</blockquote>
+                    <cite>— Revista Tres Monitos</cite>
+                </div>
+                <div class="press-quote" data-animate>
+                    <blockquote>"El equilibrio perfecto entre sofisticación y accesibilidad. Un lugar donde sentirse premium sin pretensiones, con tragos que cuentan historias."</blockquote>
+                    <cite>— Guía Oleo Restó</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario de contacto/reserva -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="contact-content" data-animate>
+                <div class="contact-info">
+                    <h2>Hacé tu reserva</h2>
+                    <p>Completá el formulario y nos pondremos en contacto para confirmar tu reserva. También podés escribirnos directamente por WhatsApp.</p>
+                    
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" 
+                                          stroke="#E8A93C" fill="none" stroke-width="2"/>
+                                    <circle cx="12" cy="9" r="2.5" fill="#E8A93C"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Dirección</h4>
+                                <p>Honduras 4413, Palermo Norte<br>C1414 Buenos Aires</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24">
+                                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" 
+                                          fill="#E8A93C"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Teléfono</h4>
+                                <p><a href="tel:+5491164383829">011 6438-3829</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <svg viewBox="0 0 24 24" width="24" height="24">
+                                    <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z" 
+                                          fill="#E8A93C"/>
+                                    <path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z" fill="#E8A93C"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Horarios</h4>
+                                <p>Martes a Domingo: 18:30 - 1:00<br>Viernes y Sábado: 18:30 - 2:00<br>Lunes: Cerrado</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="Tu número">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date">Fecha</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Hora</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Cantidad de personas</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Seleccioná</option>
+                                <option value="1-2">1-2 personas</option>
+                                <option value="3-4">3-4 personas</option>
+                                <option value="5-6">5-6 personas</option>
+                                <option value="7+">7 o más personas</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensaje (opcional)</label>
+                            <textarea id="message" name="message" rows="3" placeholder="¿Tenés alguna consulta especial?"></textarea>
+                        </div>
+                        <button type="submit" class="cta-button primary full-width">
+                            Enviar reserva por WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#hero" class="logo footer-logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 60 60" width="30" height="30">
+                                <path d="M30 5 L28 5 L28 15 L25 20 L25 50 Q25 55 30 55 Q35 55 35 50 L35 20 L32 15 L32 5 Z" 
+                                      fill="#E8A93C" opacity="0.9"/>
+                                <circle cx="30" cy="40" r="4" fill="#0A0A0A"/>
+                                <path d="M30 35 L30 45" stroke="#0A0A0A" stroke-width="1"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">ALAMBIQUE</span>
+                    </a>
+                    <p>Cocktail bar urbano en Palermo Norte. Coctelería de autor con influencia andina.</p>
+                </div>
+                
+                <div class="footer-nav">
+                    <h4>Navegación</h4>
+                    <a href="#nosotros">Nosotros</a>
+                    <a href="#menu">Menú</a>
+                    <a href="#galeria">Galería</a>
+                    <a href="#testimonios">Reseñas</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p>Honduras 4413, Palermo Norte</p>
+                    <p>C1414 Buenos Aires, Argentina</p>
+                    <p><a href="tel:+5491164383829">011 6438-3829</a></p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/alambiquebar.arg/?hl=es" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" width="20" height="20">
+                                <rect x="2" y="2" width="20" height="20" rx="5" stroke="#E8A93C" fill="none" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="5" stroke="#E8A93C" fill="none" stroke-width="2"/>
+                                <circle cx="18" cy="6" r="1.5" fill="#E8A93C"/>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/5491164383829" target="_blank" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" width="20" height="20">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" 
+                                      fill="#E8A93C"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-map">
+                    <h4>Ubicación</h4>
+                    <iframe
+                        src="https://maps.google.com/maps?q=Honduras+4413+Palermo+Norte+Buenos+Aires&output=embed"
+                        width="100%"
+                        height="200"
+                        style="border:0; border-radius: 8px;"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Alambique Bar. Todos los derechos reservados.</p>
+                <p class="credit">Diseñado por <a href="https://tuweben3dias.com" target="_blank">tuweben3dias.com</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/5491164383829?text=Hola%20Alambique%2C%20tengo%20una%20consulta" 
+       class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" width="24" height="24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" 
+                  fill="white"/>
+        </svg>
+    </a>
+
+    <script src="./script.js"></script>
+</body>
+</html>
