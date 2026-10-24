@@ -157,7 +157,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const whatsappUrl = `https://wa.me/5491164383829?text=${encodedMessage}`;
             
             // Open WhatsApp in new tab
-            window.open(whatsappUrl, '_blank');
+            window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
             
             // Optional: Show success feedback
             const submitButton = reservationForm.querySelector('button[type="submit"]');
